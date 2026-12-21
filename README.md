@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=suraj15march&label=Profile%20Views&color=1a56db&style=flat" alt="profile views" />
   <a href="https://medium.com/@suraj15march"><img src="https://img.shields.io/badge/Medium-Published%20Author-black?style=flat&logo=medium" alt="medium"/></a>
-  <a href="https://www.leetcode.com/suraj15march"><img src="https://img.shields.io/badge/LeetCode-400%2B%20Solved-orange?style=flat&logo=leetcode" alt="leetcode"/></a>
+  <a href="https://www.leetcode.com/suraj15march"><img src="https://img.shields.io/badge/LeetCode-450%2B%20Solved-orange?style=flat&logo=leetcode" alt="leetcode"/></a>
 </p>
 
 ----
@@ -78,7 +78,7 @@
 
 ---
 
-### 📊 GitHub Stats
+<!-- ### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats-surajs-projects-6210c8d8.vercel.app/api?username=suraj15march&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Suraj's GitHub Stats" width="49%"/>
@@ -86,11 +86,11 @@
 </p>
 
 <!-- Streak stats — using git-streak-stats (active replacement for herokuapp) -->
-<p align="center">
+<!-- <p align="center">
   <img src="https://streak-stats.demolab.com?user=suraj15march&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="55%"/>
 </p>
 
----
+---  -->
 
 ### 📌 Featured Article
 
